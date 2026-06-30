@@ -49,7 +49,7 @@ export default function Home() {
             <motion.div variants={itemVariants} className="flex items-center gap-2">
               <span className="w-1.5 h-1.5 rounded-full bg-sage" />
               <span className="text-xs uppercase tracking-widest text-rose font-semibold">
-                Studio Evelyn Sterling
+                Studio Michael Medhat
               </span>
             </motion.div>
             

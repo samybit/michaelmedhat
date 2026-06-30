@@ -60,13 +60,13 @@ export default function AboutPage() {
           
           <ScrollReveal delay={0.1}>
             <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl font-light text-espresso leading-[1.1]">
-              Evelyn Sterling
+              Michael Medhat
             </h1>
           </ScrollReveal>
 
           <ScrollReveal delay={0.15}>
             <p className="text-base sm:text-lg text-charcoal/80 font-light leading-relaxed max-w-md">
-              Evelyn is a fine arts graduate from the Royal Danish Academy, specializing in interior architecture and wabi-sabi composition. Her projects are not mere rooms; they are spatial canvases sculpted from raw stone, untreated wood, and unrefined fibers.
+              Michael is a fine arts graduate specializing in interior architecture and wabi-sabi composition. His projects are not mere rooms; they are spatial canvases sculpted from raw stone, untreated wood, and unrefined fibers.
             </p>
           </ScrollReveal>
 
@@ -76,7 +76,7 @@ export default function AboutPage() {
                 "My training in fine art taught me that a composition is defined as much by what is omitted as what is included. In interior design, we often rush to fill empty corners. My practice focuses on preserving those corners, allowing light and shadow to act as active, moving materials."
               </p>
               <p>
-                Currently operating between Copenhagen and Kyoto, Evelyn designs high-end residential interiors, gallery spaces, and culinary wet-rooms for clients who seek physical grounding and mental clarity in their daily spaces.
+                Currently operating between Cairo and Minya, Michael designs high-end residential interiors, gallery spaces, and culinary wet-rooms for clients who seek physical grounding and mental clarity in their daily spaces.
               </p>
             </div>
           </ScrollReveal>
@@ -88,7 +88,7 @@ export default function AboutPage() {
             <div className="relative w-full max-w-[450px] aspect-[4/5] overflow-hidden organic-mask-2 shadow-diffused-lg border border-rose/10 bg-cream">
               <Image
                 src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80"
-                alt="Portrait of artist Evelyn Sterling in natural lighting"
+                alt="Portrait of artist Michael Medhat in natural lighting"
                 fill
                 sizes="(max-width: 768px) 100vw, 450px"
                 className="object-cover hover:scale-103 transition-transform duration-[1500ms] ease-out"

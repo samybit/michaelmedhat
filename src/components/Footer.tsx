@@ -20,14 +20,14 @@ export default function Footer() {
         {/* Brand & Quote */}
         <div className="col-span-1 md:col-span-6 flex flex-col gap-6">
           <Link href="/" className="font-serif text-2xl tracking-wider text-espresso">
-            Evelyn Sterling
+            Michael Medhat
           </Link>
           <p className="font-serif text-lg md:text-xl font-light text-espresso/70 max-w-sm italic leading-relaxed">
             "A home should be a quiet sensory harbor, curated with patience and natural honesty."
           </p>
           <div className="flex flex-col gap-1 text-sm text-espresso/60 mt-4">
-            <span className="font-medium text-espresso/80">Sterling Studio</span>
-            <span>Copenhagen / Kyoto</span>
+            <span className="font-medium text-espresso/80">Medhat Studio</span>
+            <span>Cairo / Minya</span>
           </div>
         </div>
 
@@ -56,10 +56,10 @@ export default function Footer() {
           <h4 className="text-xs uppercase tracking-widest text-rose font-semibold">Inquiries</h4>
           <div className="flex flex-col gap-4 text-sm">
             <a
-              href="mailto:studio@evelynsterling.com"
+              href="mailto:michael_studio@gmail.com"
               className="text-espresso/85 hover:text-sage transition-colors duration-300 font-medium break-all flex items-center gap-1"
             >
-              studio@evelynsterling.com
+              michael_studio@gmail.com
               <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
             <div className="flex flex-col gap-2 mt-2">
@@ -89,7 +89,7 @@ export default function Footer() {
       {/* Copyright */}
       <div className="max-w-6xl mx-auto w-full border-t border-espresso/10 mt-16 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs tracking-wider text-espresso/50">
         <div>
-          © {currentYear} Evelyn Sterling Studio. All rights reserved.
+          © {currentYear} Michael Medhat Studio. All rights reserved.
         </div>
         <div className="flex gap-6">
           <Link href="/privacy" className="hover:text-espresso transition-colors">Privacy</Link>

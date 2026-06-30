@@ -56,7 +56,7 @@ export default function Navbar() {
           href="/"
           className="font-serif text-lg md:text-xl tracking-wider font-medium text-espresso hover:text-sage transition-colors duration-500"
         >
-          Evelyn Sterling
+          Michael Medhat
         </Link>
 
         {/* Desktop Menu */}
@@ -184,7 +184,7 @@ export default function Navbar() {
                 Inquire
               </Link>
               <div className="text-center text-xs tracking-wider text-espresso/40">
-                © {new Date().getFullYear()} Evelyn Sterling. All rights reserved.
+                © {new Date().getFullYear()} Michael Medhat. All rights reserved.
               </div>
             </div>
           </motion.div>

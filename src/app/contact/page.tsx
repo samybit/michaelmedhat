@@ -94,16 +94,16 @@ export default function ContactPage() {
           <div className="flex flex-col gap-6 text-sm mt-4 border-l border-rose/10 pl-6">
             <div className="flex flex-col gap-1">
               <span className="text-xs uppercase tracking-widest text-espresso/40">Studio Address</span>
-              <span className="text-espresso font-medium">Bredgade 34, 1260 København K</span>
+              <span className="text-espresso font-medium">Cairo / Minya, Egypt</span>
               <span className="text-charcoal/70">By appointment only</span>
             </div>
 
             <div className="flex flex-col gap-1">
               <span className="text-xs uppercase tracking-widest text-espresso/40">General Enquiries</span>
-              <a href="mailto:studio@evelynsterling.com" className="text-espresso font-medium hover:text-sage transition-colors">
-                studio@evelynsterling.com
+              <a href="mailto:michael_studio@gmail.com" className="text-espresso font-medium hover:text-sage transition-colors">
+                michael_studio@gmail.com
               </a>
-              <span className="text-charcoal/70">+45 88 92 12 04</span>
+              <span className="text-charcoal/70">+20 122 3680224</span>
             </div>
 
             <div className="flex flex-col gap-1">
@@ -272,7 +272,7 @@ export default function ContactPage() {
                   Brief Transmitted
                 </h3>
                 <p className="text-sm text-charcoal/70 font-light max-w-sm leading-relaxed">
-                  Thank you, {formData.name}. Evelyn Sterling Studio has securely received your project details. We will review your timeline ({formData.timeline}) and get back to you within 3 business days.
+                  Thank you, {formData.name}. Michael Medhat Studio has securely received your project details. We will review your timeline ({formData.timeline}) and get back to you within 3 business days.
                 </p>
                 <div className="w-16 h-px bg-rose/20 my-2" />
                 <Link

@@ -18,19 +18,19 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Evelyn Sterling — Fine Arts & Interior Architecture Portfolio",
+  title: "Michael Medhat — Fine Arts & Interior Architecture Portfolio",
   description: "Curated interior compositions blending organic Japandi elegance with fine art philosophies. Specializing in Kitchens, Bathrooms, Apartments, and Bedrooms.",
-  metadataBase: new URL("https://evelynsterling.com"),
+  metadataBase: new URL("https://michaelmedhat.com"),
   openGraph: {
-    title: "Evelyn Sterling — Fine Arts & Architectural Interiors",
+    title: "Michael Medhat — Fine Arts & Architectural Interiors",
     description: "Curated interior compositions blending organic Japandi elegance with fine art philosophies. Specializing in Kitchens, Bathrooms, Apartments, and Bedrooms.",
     type: "website",
     locale: "en_US",
-    siteName: "Evelyn Sterling Portfolio",
+    siteName: "Michael Medhat Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Evelyn Sterling — Fine Arts & Architectural Interiors",
+    title: "Michael Medhat — Fine Arts & Architectural Interiors",
     description: "Curated interior compositions blending organic Japandi elegance with fine art philosophies.",
   },
 };

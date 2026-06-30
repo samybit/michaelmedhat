@@ -195,7 +195,7 @@ export const portfolioData: Project[] = [
 
 export const philosophyText = {
   quote: "Beauty is found in the unadorned, the asymmetrical, and the space left quiet.",
-  intro: "Evelyn Sterling is a fine arts graduate whose design methodology sits at the precise intersection of physical art and interior architecture. Rejecting the cold industrial trends of modern brutalism, her practice champions a design philosophy centered on warmth, breathability, and tactile honesty.",
+  intro: "Michael Medhat is a fine arts graduate whose design methodology sits at the precise intersection of physical art and interior architecture. Rejecting the cold industrial trends of modern brutalism, his practice champions a design philosophy centered on warmth, breathability, and tactile honesty.",
   points: [
     {
       title: "Asymmetric Balance",

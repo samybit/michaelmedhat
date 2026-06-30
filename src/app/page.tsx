@@ -6,6 +6,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Sparkles } from "lucide-react";
 import { portfolioData, CATEGORIES, philosophyText } from "@/data/portfolio";
 import ScrollReveal from "@/components/ScrollReveal";
+import TrailingImage from "@/components/animata/image/trailing-image";
 
 export default function Home() {
   const featuredProjects = portfolioData.filter((p) => p.isFeatured);
@@ -273,17 +274,19 @@ export default function Home() {
 
       {/* Gentle CTA Section */}
       <section className="px-6 max-w-4xl mx-auto w-full text-center">
-        <ScrollReveal className="glass-panel p-8 md:p-16 rounded-3xl shadow-diffused border border-rose/10 flex flex-col items-center gap-8">
-          <span className="text-xs uppercase tracking-widest text-rose font-bold">Collaborations</span>
-          <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-light text-espresso leading-snug">
+        <ScrollReveal className="glass-panel p-8 md:p-16 rounded-3xl shadow-diffused border border-rose/10 flex flex-col items-center gap-8 relative overflow-hidden group">
+          <TrailingImage contained className="absolute inset-0 pointer-events-none opacity-30 z-0" />
+          
+          <span className="relative z-10 text-xs uppercase tracking-widest text-rose font-bold">Collaborations</span>
+          <h2 className="relative z-10 font-serif text-3xl md:text-4xl lg:text-5xl font-light text-espresso leading-snug">
             Interested in creating <br />a space of <span className="italic text-sage">pause</span>?
           </h2>
-          <p className="text-sm text-charcoal/70 font-light max-w-lg leading-relaxed">
+          <p className="relative z-10 text-sm text-charcoal/70 font-light max-w-lg leading-relaxed">
             We are accepting architectural consultancies, interior design commissions, and material inquiries for 2026. Let's build a space crafted with sensory clarity.
           </p>
           <Link
             href="/contact"
-            className="px-8 py-3.5 bg-espresso text-alabaster text-xs uppercase tracking-widest rounded-full hover:bg-sage transition-all duration-500 hover:shadow-diffused hover:translate-y-[-2px]"
+            className="relative z-10 px-8 py-3.5 bg-espresso text-alabaster text-xs uppercase tracking-widest rounded-full hover:bg-sage transition-all duration-500 hover:shadow-diffused hover:translate-y-[-2px]"
           >
             Inquire & Connect
           </Link>
